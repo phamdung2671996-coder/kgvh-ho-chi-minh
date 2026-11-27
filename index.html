@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Không gian văn hóa Hồ Chí Minh – Công an phường Thới An</title>
+  <meta name="description" content="Không gian văn hóa Hồ Chí Minh trực tuyến của Công an phường Thới An">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- THANH ĐIỀU HƯỚNG -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#trang-chu" class="nav__brand">
+        <img class="nav__logo" id="navLogo" alt="Công an hiệu" hidden>
+        <span class="nav__names"><small data-site="capTren"></small><span data-site="donVi"></span></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Mở menu">☰</button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#tieu-su">Tiểu sử</a>
+        <a href="#dong-thoi-gian">Dòng thời gian</a>
+        <a href="#tu-tuong">Tư tưởng &amp; Lời dạy</a>
+        <a href="#thu-vien">Thư viện</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- TRANG CHỦ -->
+  <section class="hero" id="trang-chu">
+    <div class="hero__pattern" aria-hidden="true"></div>
+    <img class="hero__drum" id="drum" alt="" aria-hidden="true" hidden>
+    <div class="hero__inner">
+      <div class="hero__content">
+        <div class="title-wrap">
+        <h1 class="hero__title" data-site="tieuDe"></h1>
+        <div class="divider"><span></span><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg><span></span></div>
+        </div>
+        <p class="hero__desc" id="heroDesc"></p>
+        <a href="#tieu-su" class="btn">Bắt đầu tham quan</a>
+      </div>
+      <figure class="hero__portrait" id="heroPortrait"></figure>
+    </div>
+    <svg class="hero__lotus" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="currentColor">
+        <path d="M0 120 L0 95 Q150 60 300 95 Q450 60 600 95 Q750 60 900 95 Q1050 60 1200 95 L1200 120Z" opacity=".35"/>
+        <g id="lotusRow"></g>
+      </g>
+    </svg>
+  </section>
+
+  <!-- 1. TIỂU SỬ -->
+  <section class="section" id="tieu-su">
+    <div class="container">
+      <header class="section__head">
+        <h2>Tiểu sử</h2>
+      </header>
+      <div class="bio">
+        <figure class="bio__photo" id="bioPhoto"></figure>
+        <div class="bio__text" id="bioText"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. DÒNG THỜI GIAN -->
+  <section class="section section--alt" id="dong-thoi-gian">
+    <div class="container">
+      <header class="section__head">
+        <h2>Dòng thời gian</h2>
+      </header>
+      <div class="tl-intro" id="tlIntro"></div>
+      <ol class="timeline" id="timeline"></ol>
+      <div class="tl-outro" id="tlOutro"></div>
+    </div>
+  </section>
+
+  <!-- 3. TƯ TƯỞNG & LỜI DẠY -->
+  <section class="section" id="tu-tuong">
+    <div class="container">
+      <header class="section__head">
+        <h2>Tư tưởng &amp; Lời dạy</h2>
+      </header>
+      <div class="featured" id="featured"></div>
+      <h3 class="sub" id="themesHead">Chủ đề tư tưởng</h3>
+      <div class="grid grid--3" id="themes"></div>
+      <h3 class="sub" id="quotesHead">Trích dẫn</h3>
+      <div class="grid grid--3" id="quotes"></div>
+    </div>
+  </section>
+
+  <!-- 4. THƯ VIỆN -->
+  <section class="section section--alt" id="thu-vien">
+    <div class="container">
+      <header class="section__head">
+        <h2>Thư viện tư liệu</h2>
+      </header>
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" data-tab="anh" role="tab">Ảnh</button>
+        <button class="tab" data-tab="sach" role="tab">Sách</button>
+      </div>
+      <div class="tabpanel is-active" id="tab-anh"><div class="grid grid--3 gallery" id="gallery"></div><p class="source" id="galleryNguon"></p></div>
+      <div class="tabpanel" id="tab-sach"><div class="grid grid--4" id="books"></div></div>
+    </div>
+  </section>
+
+  <!-- CHÂN TRANG -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__unit">
+        <img class="footer__logo" id="footLogo" alt="Công an hiệu" hidden>
+        <div>
+          <p class="footer__muted" data-site="capTren"></p>
+          <p class="footer__brand" data-site="donVi"></p>
+        </div>
+      </div>
+      <div id="footerContact" class="footer__contact"></div>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> <span data-site="donVi"></span> · <span data-site="tieuDe"></span></p>
+  </footer>
+
+  <!-- XEM ẢNH PHÓNG TO -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="Đóng">×</button>
+    <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="Ảnh trước">‹</button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="Ảnh sau">›</button>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Lên đầu trang">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
